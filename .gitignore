@@ -1,0 +1,5 @@
+/.lake/
+/outputs/
+/work/
+*.olean
+*.ilean
